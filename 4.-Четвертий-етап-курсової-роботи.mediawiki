@@ -1,3 +1,87 @@
 ==Опис даних, що використовуються у роботі==
 
+Для належної роботи програми потрібні наступні дані:
+* Список символьних кодів компаній на торгових біржах;
+* Історичні дані цін на акції компанії.
+
+Усі дані отримуються через запити, у заголовках яких є відповідний ключ API, що доєднується до кожного запиту інформації.
+
+
 ==Приклад роботи розробленої програми==
+
+Нвведений приклад базується на квартальнихїх даних S&P 500:
+
+To continue, choose an option below:
+S - to choose another stock
+Q - to quit
+
+Enter a character: S
+To choose a company, enter a responding integer from the list below
+
+------------------- List of companies symbols -------------------
+
+1 - ZS
+
+2 - PTKFF
+
+...
+
+17 - F
+
+18 - NCLH
+Enter the number of company: 11
+
+Company: HENDERSON LAND DEVELOPMENT CO
+
+Stock exchange: PNK
+
+Market: us_market
+
+Average return: 0.0049
+
+Daily volatility: 0.1013
+
+Monthly volatility: 0.4642
+
+Annual volatility: 1.608
+
+Sharpe ratio: 0.0485
+
+To continue choose an option below:
+G - to get volatility prediction from GARCH modeling
+S - to choose another stock
+Q - to quit
+
+Enter a character: G
+
+Prediction of volatility since 2020-05-29 for 10 days
+
+2020-05-29
+
+h.01    0.015171
+
+h.02    0.023462
+
+h.03    0.029075
+
+h.04    0.032875
+
+h.05    0.035448
+
+h.06    0.037190
+
+h.07    0.038369
+
+h.08    0.039167
+
+h.09    0.039708
+
+h.10    0.040074
+
+To continue choose an option below:
+S - to choose another stock
+Q - to quit
+
+Enter a character: Q
+
+Thank you for using!
