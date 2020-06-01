@@ -9,80 +9,31 @@
 
 ==Приклад роботи розробленої програми==
 
-Нвведений приклад базується на квартальнихїх даних S&P 500:
+Наведений приклад не отримує даних від користувача та виводить у консоль інформацію про індекс Standard&Poors 500 базуючись на даних отриманих через API:
 
-To continue, choose an option below:
-S - to choose another stock
-Q - to quit
-
-Enter a character: S
-To choose a company, enter a responding integer from the list below
-
-------------------- List of companies symbols -------------------
-
-1 - ZS
-
-2 - PTKFF
-
-...
-
-17 - F
-
-18 - NCLH
-
-Enter the number of company: 11
-
-Company: HENDERSON LAND DEVELOPMENT CO
-
-Stock exchange: PNK
-
-Market: us_market
-
-Average return: 0.0049
-
-Daily volatility: 0.1013
-
-Monthly volatility: 0.4642
-
-Annual volatility: 1.608
-
-Sharpe ratio: 0.0485
-
-To continue choose an option below:
-G - to get volatility prediction from GARCH modeling
-S - to choose another stock
-Q - to quit
-
-Enter a character: G
-
-Prediction of volatility since 2020-05-29 for 10 days
-
-2020-05-29
-
-h.01    0.015171
-
-h.02    0.023462
-
-h.03    0.029075
-
-h.04    0.032875
-
-h.05    0.035448
-
-h.06    0.037190
-
-h.07    0.038369
-
-h.08    0.039167
-
-h.09    0.039708
-
-h.10    0.040074
-
-To continue choose an option below:
-S - to choose another stock
-Q - to quit
-
-Enter a character: Q
-
-Thank you for using!
+ To continue, choose an option below:
+ S - to choose another stock
+ Q - to quit
+ Enter a character: S
+ To choose a company, enter a responding integer from the list below
+ Company: S&P 500
+ Stock exchange: SNP
+ Market: us_market
+ Average return: 0.0197
+ Daily volatility: 0.1076
+ Monthly volatility: 0.4933
+ Annual volatility: 1.7087
+ Sharpe ratio: 0.1828
+ Prediction of volatility since 2020-03-01 for 10 days
+ 2020-03-01
+ h.01    0.003894
+ h.02    0.004394
+ h.03    0.004872
+ h.04    0.005330
+ h.05    0.005769
+ h.06    0.006188
+ h.07    0.006590
+ h.08    0.006974
+ h.09    0.007342
+ h.10    0.007694
+ Process finished with exit code 0
